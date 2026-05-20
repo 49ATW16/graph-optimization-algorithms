@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+figures/*.png
+!figures/.gitkeep
